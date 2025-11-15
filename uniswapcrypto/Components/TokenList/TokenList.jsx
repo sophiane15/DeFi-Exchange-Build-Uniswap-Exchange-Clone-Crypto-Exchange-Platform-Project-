@@ -3,15 +3,15 @@ import Image from "next/image";
 import images from "../../assets";
 import Style from "./TokenList.module.css";
 
-const TokenList = ({ tokenDate, setOpenBox }) => {
+const TokenList = ({ tokenDate, setOpenTokenBox }) => {
   const data = [1, 2, 3, 4, 5, 6, 7];
   return (
     <div className={Style.TokenList}>
       <p
         className={Style.TokenList_close}
-        onClick={() => setOpenBox(false)}
+        onClick={() => setOpenTokenBox(false)}
       >
-        <Image src={images.closse} alt="closse" width={50} height={50} />
+        <Image src={images.cross} alt="cross" width={50} height={50} />
       </p>
       <div className={Style.TokenList_title}>
         <h2>Your Token List</h2>

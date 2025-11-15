@@ -3,9 +3,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 // IMPORT INTERNAL
-import Style from './NavBar.module.css';
-import images from '../../assets';
-import {Model, TokenList} from '../index';
+import Style from "./NavBar.module.css";
+import images from "../../assets";
+import { Model, TokenList } from "../index";
 
 const NavBar = () => {
   const menuItems = [ 
@@ -25,14 +25,15 @@ const NavBar = () => {
 //USESTATE
 const [openModel, setOpenModel] = useState(false);
 const [openTokenBox, setOpenTokenBox] = useState(false);
+const [account, setAccount] = useState(false);
 
   return (
   <div className={Style.NavBar}> 
     <div className={Style.NavBar_box}>
     <div className={Style.NavBar_box_left}>
   {/* Logo */}
-  <div className={Style.NavBar_box_left_logo}>
-    <Image src={images.uniswap} alt="Uniswap" width={40} height={40} />
+  <div className={Style.NavBar_box_left_img}>
+    <Image src={images.uniswap} alt="logo" width={50} height={50} />
   </div>
   
   {/* Menu Items */}
@@ -65,7 +66,11 @@ const [openTokenBox, setOpenTokenBox] = useState(false);
     </div>
     <p>Network Name</p>
   </div>
-  <button onClick={() => setOpenModel(true)}>Address</button>
+  {account ? (
+    <button onClick={() => setOpenModel(true)}>Connect</button>
+  ) : (
+    <button onClick={() => setOpenTokenBox(true)}>0xzrdzff5dykto..</button>
+  )}
 
   {openModel && (
     <Model setOpenModel={setOpenModel} connectWallet="Connect" />
@@ -74,7 +79,7 @@ const [openTokenBox, setOpenTokenBox] = useState(false);
 </div>
 
 {/*// TOKENLIST COMPONENT */}
-{!openTokenBox && (
+{openTokenBox && (
   <TokenList tokenDate="hey" setOpenTokenBox={setOpenTokenBox} />
 )}
 </div>

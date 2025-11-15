@@ -4,7 +4,7 @@ import Image from "next/image";
 //INTERNAL IMPORT
 import Style from "./HeroSection.module.css";
 import images from "../../assets";
-import { ToTokenList, SearchToken } from "../index";
+import { Token, ToTokenList, SearchToken } from "../index";
 
 const HeroSection = ({ accounts, tokenData }) => {
   //USESTATE
@@ -42,7 +42,7 @@ const HeroSection = ({ accounts, tokenData }) => {
 
       <div className={Style.HeroSection_box_input}>
         <input type="text" placeholder="0" />
-        <button onClick={()=> openToken(true)}>
+        <button onClick={()=> setOpenToken(true)}>
         <Image 
           src={images.image || images.etherlogo} 
           width={20}
@@ -56,7 +56,7 @@ const HeroSection = ({ accounts, tokenData }) => {
 
       <div className={Style.HeroSection_box_input}>
         <input type="text" placeholder="0" />
-        <button onClick={()=> openToken(true)}>
+        <button onClick={()=> setOpenTokenTwo(true)}>
         <Image 
           src={TokenTwo.image || images.etherlogo} 
           width={20}
@@ -75,22 +75,22 @@ const HeroSection = ({ accounts, tokenData }) => {
       )}
     </div>
 
-    {openSetting && <Token openSetting={openSetting} />}
+    {openSetting && <Token setOpenSetting={setOpenSetting} />}
 
     {openToken && (
        <SearchToken
-          openToken={setopenToken}
-          tokens={setTokenOne}
+          openToken={setOpenToken}
+          tokens={(setTokenOne)}
           tokenData={tokenData}
-    />  
+       />  
     )}
-    {openSetting && (
+    {openTokenTwo && (
       <SearchToken
-         openToken={setopenTokensTwo}
-         tokens={setTokenTwo}
+         openToken={setOpenTokenTwo}
+         tokens={(token) => setTokenTwo(token)}
          tokenData={tokenData}
       />
-  )}
+    )}
     </div>
   );
 };
