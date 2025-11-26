@@ -9,7 +9,7 @@
         "version": "0.8.17",
         "settings": {
           "optimizer": {
-            "enabled": false,
+            "enabled": true,
             "runs": 200
           },
           "outputSelection": {
@@ -36,15 +36,15 @@
         "SingleSwapTokenV2"
       ]
     },
-    "/Users/sofianemoussouni/uniswapcrypto/uniswapcrypto/contracts/SwapToken.sol": {
-      "lastModificationDate": 1763221348874,
-      "contentHash": "e6cd0bbd9bb18e305dd746baac96f7f3",
-      "sourceName": "contracts/SwapToken.sol",
+    "/Users/sofianemoussouni/uniswapcrypto/uniswapcrypto/contracts/SwapMultiHop.sol": {
+      "lastModificationDate": 1763757447239,
+      "contentHash": "d78e14f09e353694268e2e57a864df54",
+      "sourceName": "contracts/SwapMultiHop.sol",
       "solcConfig": {
         "version": "0.8.17",
         "settings": {
           "optimizer": {
-            "enabled": false,
+            "enabled": true,
             "runs": 200
           },
           "outputSelection": {
@@ -71,7 +71,7 @@
         ">=0.7.0 <0.9.0"
       ],
       "artifacts": [
-        "SingleSwapToken"
+        "SwapMultiHop"
       ]
     },
     "/Users/sofianemoussouni/uniswapcrypto/uniswapcrypto/node_modules/@uniswap/v3-periphery/contracts/libraries/TransferHelper.sol": {
@@ -82,7 +82,7 @@
         "version": "0.8.17",
         "settings": {
           "optimizer": {
-            "enabled": false,
+            "enabled": true,
             "runs": 200
           },
           "outputSelection": {
@@ -119,7 +119,7 @@
         "version": "0.8.17",
         "settings": {
           "optimizer": {
-            "enabled": false,
+            "enabled": true,
             "runs": 200
           },
           "outputSelection": {
@@ -156,7 +156,7 @@
         "version": "0.8.17",
         "settings": {
           "optimizer": {
-            "enabled": false,
+            "enabled": true,
             "runs": 200
           },
           "outputSelection": {
@@ -191,7 +191,7 @@
         "version": "0.8.17",
         "settings": {
           "optimizer": {
-            "enabled": false,
+            "enabled": true,
             "runs": 200
           },
           "outputSelection": {
@@ -218,6 +218,229 @@
         "IUniswapV3SwapCallback"
       ]
     },
+    "/Users/sofianemoussouni/uniswapcrypto/uniswapcrypto/contracts/SwapToken.sol": {
+      "lastModificationDate": 1763890293198,
+      "contentHash": "84286f0aeaa99161b0c6ea24d0bc626f",
+      "sourceName": "contracts/SwapToken.sol",
+      "solcConfig": {
+        "version": "0.8.17",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "@uniswap/v3-periphery/contracts/libraries/TransferHelper.sol",
+        "@uniswap/v3-periphery/contracts/interfaces/ISwapRouter.sol"
+      ],
+      "versionPragmas": [
+        ">=0.7.0 <0.9.0"
+      ],
+      "artifacts": [
+        "SingleSwapToken"
+      ]
+    },
+    "/Users/sofianemoussouni/uniswapcrypto/uniswapcrypto/node_modules/@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol": {
+      "lastModificationDate": 1763032152344,
+      "contentHash": "909ab67fc5c25033fe6cd364f8c056f9",
+      "sourceName": "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "solcConfig": {
+        "version": "0.8.17",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "../IERC20.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "IERC20Metadata"
+      ]
+    },
+    "/Users/sofianemoussouni/uniswapcrypto/uniswapcrypto/node_modules/@openzeppelin/contracts/token/ERC20/ERC20.sol": {
+      "lastModificationDate": 1763032152176,
+      "contentHash": "3ae5166c6827a9cf1a7a462d1632b464",
+      "sourceName": "@openzeppelin/contracts/token/ERC20/ERC20.sol",
+      "solcConfig": {
+        "version": "0.8.17",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "./IERC20.sol",
+        "./extensions/IERC20Metadata.sol",
+        "../../utils/Context.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "ERC20"
+      ]
+    },
+    "/Users/sofianemoussouni/uniswapcrypto/uniswapcrypto/node_modules/@openzeppelin/contracts/utils/Context.sol": {
+      "lastModificationDate": 1763032152159,
+      "contentHash": "f07feb4a44b1a4872370da5aa70e8e46",
+      "sourceName": "@openzeppelin/contracts/utils/Context.sol",
+      "solcConfig": {
+        "version": "0.8.17",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "Context"
+      ]
+    },
+    "/Users/sofianemoussouni/uniswapcrypto/uniswapcrypto/contracts/interfaces/ERC20Life.sol": {
+      "lastModificationDate": 1763890203835,
+      "contentHash": "43055bb1db028f76863816a919e412d9",
+      "sourceName": "contracts/interfaces/ERC20Life.sol",
+      "solcConfig": {
+        "version": "0.8.17",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "@openzeppelin/contracts/token/ERC20/ERC20.sol"
+      ],
+      "versionPragmas": [
+        ">=0.7.0 <0.9.0"
+      ],
+      "artifacts": [
+        "LifeToken"
+      ]
+    },
+    "/Users/sofianemoussouni/uniswapcrypto/uniswapcrypto/contracts/interfaces/ERC20Boo.sol": {
+      "lastModificationDate": 1763890198434,
+      "contentHash": "b5f9d91ae763e6c27407a055f8da7573",
+      "sourceName": "contracts/interfaces/ERC20Boo.sol",
+      "solcConfig": {
+        "version": "0.8.17",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "@openzeppelin/contracts/token/ERC20/ERC20.sol"
+      ],
+      "versionPragmas": [
+        ">=0.7.0 <0.9.0"
+      ],
+      "artifacts": [
+        "BooToken"
+      ]
+    },
     "/Users/sofianemoussouni/uniswapcrypto/uniswapcrypto/contracts/interfaces/IERC20.sol": {
       "lastModificationDate": 1763032476872,
       "contentHash": "5734e9ca98b2d3f94042d7a38ee21ec5",
@@ -226,7 +449,7 @@
         "version": "0.8.17",
         "settings": {
           "optimizer": {
-            "enabled": false,
+            "enabled": true,
             "runs": 200
           },
           "outputSelection": {
@@ -261,7 +484,7 @@
         "version": "0.8.17",
         "settings": {
           "optimizer": {
-            "enabled": false,
+            "enabled": true,
             "runs": 200
           },
           "outputSelection": {

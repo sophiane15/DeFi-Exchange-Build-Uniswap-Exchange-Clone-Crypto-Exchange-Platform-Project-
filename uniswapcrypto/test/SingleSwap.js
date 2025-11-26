@@ -62,6 +62,19 @@ it("swapExactOutputSingle", async () => {
        console.log(accounts[1].address);
        console.log("Dai balance", await dai.balanceOf(accounts[0].address));
        console.log("Dai balance", await dai.balanceOf(accounts[1].address));
+
+
+       it("should show account balances", async () => {
+  const [deployer, account1, account2] = await ethers.getSigners();
+  
+  console.log("Adresse du déploiement :", singleSwapToken.address);
+  console.log("Compte 1 :", account1.address);
+  console.log("Compte 2 :", account2.address);
+  
+  // Afficher les soldes
+  const balance1 = await ethers.provider.getBalance(account1.address);
+  console.log("Solde compte 1:", ethers.utils.formatEther(balance1), "ETH");
+});
     });
 });
 

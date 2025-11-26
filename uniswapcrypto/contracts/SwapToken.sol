@@ -43,10 +43,10 @@ contract SingleSwapToken {
     }
 
 
-function swapExactOutputSingle(uint amountOut, uint amountInMaximum) 
-external 
-returns (uint amountIn){
-   TransferHelper.safeTransferFrom(
+   function swapExactOutputSingle(uint amountOut, uint amountInMaximum) 
+      external 
+      returns (uint amountIn){
+        TransferHelper.safeTransferFrom(
          WETH9, 
          msg.sender, 
          address(this), 
