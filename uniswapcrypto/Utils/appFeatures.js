@@ -79,7 +79,7 @@ export const connectingwithLifeToken = async () => {
     } catch (error) {
         console.log("error");
     }
-
+}
 
 //FTCHING CONTRACT-----------------------
 
@@ -99,7 +99,7 @@ export const connectingwithSingleSwapToken = async () => {
     } catch (error) {
         console.log("error");
     }
-
+}
 
 //FTCHING CONTRACT-----------------------
 
@@ -118,7 +118,7 @@ export const connectingwithIWETHToken = async () => {
         return contract;
     } catch (error) {
         console.log("error");
-    }
+    }}
 
 
 //FTCHING CONTRACT-----------------------

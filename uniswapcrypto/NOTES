@@ -1,7 +1,7 @@
 // deployer le site :
      npm run dev
-
-
+npx hardhat run scripts/deploy.js --network localhoste
+cl
 // pour mettre à jour votre dépôt GitHub avec les modifications apportées. Voici les étapes à suivre :
 
 // Vérifiez l'état actuel de votre dépôt :
